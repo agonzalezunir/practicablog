@@ -1,12 +1,12 @@
-document.querySelectorAll('.toggle-btn').forEach(button => {
-    button.addEventListener('click', () => {
-        const content = button.previousElementSibling;
-        content.classList.toggle('show');
-
-        if (content.classList.contains('show')) {
-            button.textContent = "Leer menos";
+    document.querySelectorAll('.toggle').forEach(boton => {
+    boton.addEventListener('click', () => {
+        const textoExtra = boton.previousElementSibling.querySelector('.mas');
+        if (textoExtra.style.display === 'inline') {
+            textoExtra.style.display = 'none';
+            boton.textContent = 'Ver más';
         } else {
-            button.textContent = "Leer más";
+            textoExtra.style.display = 'inline';
+            boton.textContent = 'Ver menos';
         }
     });
 });

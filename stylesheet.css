@@ -1,0 +1,134 @@
+/* Fondo negro en los bordes */
+html, body {
+    font-family: 'Courier New';
+    margin: 0;
+    background-color: #000;
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;  /* header arriba, main debajo */
+    align-items: center;     /* centra horizontalmente */
+}
+
+/* Zona central  */
+header, main {
+    width: 70%;              /* zona blanca ocupa el 70% */
+    background-color: #555;
+    box-sizing: border-box;
+}
+
+/* --- Header --- */
+header {
+    text-align: center;
+    color: #aaa;
+    padding: 3rem 1rem;
+    border-bottom: 2px solid orange;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin: 0;
+    color: white;
+}
+
+header h2 {
+    font-size: 1.3rem;
+    color: #555;
+    margin-top: 0.5rem;
+}
+
+
+/* --- Main con dos columnas, para artículos y navegación --- */
+main {
+    display: flex;
+    width: 70%;
+
+}
+
+/* Zona de artículos (izquierda) */
+section {
+    flex: 0 0 60%;
+    padding: 2rem;
+    color: white;
+}
+
+section h3 {
+    color: orange;
+}
+
+section fecha {
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* Artículos */
+article img {
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+/* Oculta el texto extra inicialmente */
+.mas {
+    display: none;
+}
+
+/* Botón */
+.toggle {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    font-size: 0.9rem;
+    border-radius: 3px;
+}
+
+.toggle:hover {
+    background-color: #e05500;
+}
+
+/* Navegación lateral (derecha) */
+aside {
+    flex: 0 0 20%;
+    padding: 2rem;
+    color: white;
+
+}
+
+aside h3 {
+    color: orange;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    width: 70%;
+    background-color: #333;
+    color: #aaa;
+}
+
+/* Colores de enlaces */
+/* Enlace normal (no visitado) */
+a:link {
+    color: #ff6600;
+    text-decoration: none;
+}
+
+/* Enlace ya visitado */
+a:visited {
+    color: #999999;
+}
+
+/* Hover */
+a:hover {
+    color: #000000;
+    text-decoration: underline;
+}
+
+/* Click */
+a:active {
+    color: #ff3300;
+}
