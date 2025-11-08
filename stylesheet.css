@@ -14,8 +14,8 @@ body {
 
 /* Zona central  */
 header, main {
-    width: 70%;              /* zona blanca ocupa el 70% */
-    background-color: #555;
+    width: 70%;              /* zona central ocupa el 70% */
+    background-color: #444444;
     box-sizing: border-box;
 }
 
