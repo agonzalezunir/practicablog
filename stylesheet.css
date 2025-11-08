@@ -1,6 +1,6 @@
 /* Fondo negro en los bordes */
 html, body {
-    font-family: 'Courier New';
+    font-family: 'Consolas';
     margin: 0;
     background-color: #000;
     height: 100%;
@@ -132,3 +132,4 @@ a:hover {
 a:active {
     color: #ff3300;
 }
+
